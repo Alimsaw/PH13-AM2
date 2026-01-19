@@ -7,8 +7,6 @@
 body {
     max-width: 1600px;
     background-color: #1A0B2E;
-    border: solid 1px white; 
-    padding-bottom:200px;
 }
 
 /* shared style */
@@ -117,7 +115,7 @@ header {
     align-items: center;
 }
 
-.rgb {
+.rgb img {
     width: 350px;
 }
 
@@ -135,10 +133,14 @@ header {
     width: 200px;
 }
 
+.micro img {
+    max-width: 116px;
+}
+
 .micronew {
     position: absolute;
-    top: 17%;
-    right: 41%;
+    top: 116px;
+    right: 646px;
     color: #1A0B2E;
     padding: 8px 16px;
     background-color: #00FF88;
@@ -225,52 +227,54 @@ header {
 
 @media screen and (max-width: 576px) {
     .banner{
+        background-image: url(../images/imagebanner.png);
         display: flex;
         flex-direction: column;
         align-items: center;
         padding: 40px 20px;
         background-repeat: no-repeat;
         background-position: center;
-        background-size: contain;
+        background-size: cover;
         gap: 24px;
     }
 
     .mic {
-
+        margin-bottom: 24px;
+        /* position: relative;  */
 
     }
 
 
-    .rgb {
-        position: absolute;
-        top: 26px;
-        right: 16px;
-    }
+    /* .rgb {
+        position: relative;
+        top: 25px;
+        right: 0px; 
+    } */
 
     .rgb img {
         width: 200px;
     }
 
     .micro {
-        position: absolute;
-        top: 63px;
-        right: 102px;
+        /* position: absolute;  */
+        top: 105px; 
+        right: 109px; 
     
     }
 
     .micro img {
-        width: 80px;
+        max-width: 46px;
     }
 
     .micronew {
-    position: absolute;
-    top: 20px;
-    right: 156px;
+    
+    top: 43px;
+    right: 192px;
     color: #1A0B2E;
     padding: 8px 16px;
     background-color: #00FF88;
     font-weight: 600;
-    font-size: 18px;
+    font-size: 16px;
     border-radius: 100px;
     box-shadow: 0px 0px 20px 1px #00FF88;
 }
@@ -296,8 +300,18 @@ header {
         font-size: 16px;
         color: #ffffff;
         opacity: 80%;
+        text-align: center;
 
     }
+
+    .btn1 {
+        display: block;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        
+    }
+
 
 }
 
@@ -385,25 +399,7 @@ header {
 
 
 @media screen and (max-width: 576px) {
-
     
-    .aboutbottom {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 40px;
-    align-items: center;
-    }
-
-    .about {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column; 
-    padding: 40px 20px;
-
-    }
-
-
 .abouttitle {
     display: flex;
     flex-direction: column;
@@ -419,8 +415,6 @@ header {
     font-size: 32px;
     color: #ffffff;
     text-align: center;
-
-
     }
 
 .abouttitle h3 {
@@ -439,6 +433,24 @@ header {
     opacity: 10%;
 
     }
+    
+    .aboutbottom {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    align-items: center;
+    }
+
+    .about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    padding: 40px 20px;
+    border: 1px solid red;
+    }
+
+
 
 
 }
@@ -449,6 +461,15 @@ header {
 .whychoose {
     background-color: #230E3D;
     padding: 120px 200px;
+}
+
+.why{
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
 }
 
 .whychoosecontainer {
@@ -529,6 +550,11 @@ header {
 
     }
 
+    .why{
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
     
 }
 
@@ -548,6 +574,20 @@ header {
 }
 
 .episodess h2 {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.episodesss {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.episodesss h2 {
     color: #ffffff;
     font-weight: 700;
     font-size: 48px;
@@ -669,6 +709,10 @@ header {
     margin-bottom: 60px;
 }
 
+.episodesss {
+    margin-bottom: 60px;
+}
+
 .cardcontainer{
     display: grid;
     grid-template-columns: repeat(1, 1fr);
@@ -677,6 +721,13 @@ header {
 }
 
 .episodess h2 {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+.episodesss h2 {
     color: #ffffff;
     font-weight: 700;
     font-size: 32px;
@@ -806,4 +857,97 @@ header {
 .icon li img {
     width: 20px;
 }
+}
+
+/* Footer  */
+
+.footer {
+    background-image: url(../images/footer-bg.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    /* height: 412px;  */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    padding: 120px 40px;
+}
+
+.footericon img {
+    max-width: 410px;
+
+}
+
+.footericon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+}
+
+.icontray {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.icontray div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    font-size: 16px;
+    
+}
+
+.icontray img {
+    width: 24px;
+}
+
+.icontray span {
+    opacity: 60%;
+}
+
+.footertxt {
+    color: #ffffff;
+    font-size: 16px;
+    opacity: 60%;
+}
+
+
+@media screen and (max-width: 576px) {
+    .icontray {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    align-items: center;
+    gap: 16px;
+}
+
+.footer {
+    background-image: url(../images/imagefooter.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* max-height: auto;  */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background-position: center;
+    padding: 40px 20px;
+}
+
+.footericon img {
+    max-width: 219px;
+}
+    
+}
+
+
+header {
+    border-bottom: 1px solid #412567;
 }
